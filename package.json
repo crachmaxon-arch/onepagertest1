@@ -1,0 +1,17 @@
+{
+  "name": "rafael-silva-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "Rafael Silva",
+  "license": "ISC",
+  "description": "Personal portfolio website for Rafael Silva - Senior Full Stack Developer",
+  "dependencies": {
+    "vite": "^7.3.1"
+  }
+}
